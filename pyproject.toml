@@ -7,10 +7,11 @@ authors = [
 ]
 description = "Detect deprecated/removed imports, methods, and arguments in Qiskit 1.0 and 2.0"
 readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.8"
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: Apache Software License",
     "Operating System :: OS Independent",
 ]
 
@@ -25,5 +26,5 @@ QKT = "flake8_qiskit_migration.plugin:Plugin"
 flake8-qiskit-migration = "flake8_qiskit_migration.command:cli"
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling>=1.27.0"]
 build-backend = "hatchling.build"
